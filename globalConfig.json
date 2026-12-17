@@ -192,7 +192,7 @@
     "meta": {
         "name": "TA_ucc_mako_repro",
         "restRoot": "ta_ucc_mako_repro",
-        "version": "1.0.0",
+        "version": "0.0.0+b82ffb9",
         "displayName": "UCC Mako Repro",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
