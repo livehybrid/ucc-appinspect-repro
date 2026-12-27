@@ -163,7 +163,7 @@ jobs:
   appinspect-shared-pipeline:
     name: AppInspect via shared pipeline (pinned 4.2.1) — passes, masking the issue
     needs: build
-    uses: livehybrid/deploy-splunk-app-action/.github/workflows/appinspect-cli.yml@main
+    uses: livehybrid/deploy-splunk-app-action/.github/workflows/appinspect-cli.yml@v1
     with:
       tags: "cloud,future"
     secrets:
